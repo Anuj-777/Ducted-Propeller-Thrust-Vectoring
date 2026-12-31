@@ -30,6 +30,14 @@ The primary objective was to experimentally investigate how different combinatio
 | Joint angular range | −30° to +30° |
 | Additional components | Motor spider and safety grille |
 
+## Experimental Setup
+
+### Ducted Propeller Assembly
+![Ducted Propeller Assembly](images/ducted_propeller_assembly.png)
+
+### Experimental Test Rig
+![Experimental Test Rig](images/experimental_test_rig.png)
+
 ## Experimental Methodology
 
 The experimental investigation covered nine combinations of the two nozzle joint angles:
