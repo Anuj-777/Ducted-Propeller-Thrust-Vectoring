@@ -74,7 +74,6 @@ Selected measurements at 100% throttle:
 - Opposing joint angles produced relatively small lateral forces compared with configurations where both joints were deflected in the same direction.
 - Joint commands do not translate directly into equivalent flow-deflection angles or lateral forces.
 
-*Note: The reported force values are experimental measurements, not BEMT or simulation outputs.*
 
 ## Theoretical Analysis
 
